@@ -1,0 +1,157 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #1e293b;
+    color: white;
+    height: 70px;
+}
+
+.logo img {
+    height: 140px;
+    width: auto;
+    align-items: center;
+    display: flex;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* TÍTULO */
+.container h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+/* RADIO BUTTONS */
+.opcoes {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.opcoes label {
+    font-weight: 500;
+}
+
+/* BOTÃO */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #43a047;
+}
+
+/* PAINÉIS */
+.painel {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+}
+
+/* INPUT CARTÃO */
+#numeroCartao {
+    width: calc(100% - 50px);
+}
+
+#bandeira {
+    width: 40px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+/* ERRO */
+.erro {
+    color: #ef4444;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* SUCESSO */
+.sucesso {
+    margin-top: 20px;
+    text-align: center;
+    color: #16a34a;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    .container {
+        margin: 20px;
+    }
+}
