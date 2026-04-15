@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>BuyFast - Pagamento</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="img/logo-buyfast.png" alt="logo do site">
+  </div>
+
+  <nav>
+    <a href="#">Categorias</a>
+    <a href="#">Contato</a>
+    <a href="#">Ajuda</a>
+    <a href="#">Minha Conta</a>
+  </nav>
+</header>
+
+<section class="container">
+
+  <h2>Escolha sua forma de pagamento</h2>
+
+  <label for="valor">Valor:</label>
+  <input type="number" id="valor" oninput="atualizarValor()">
+
+  <div class="opcoes">
+    <label><input type="radio" name="pagamento" value="pix" checked> Pix</label>
+    <label><input type="radio" name="pagamento" value="cartao"> Cartão de Crédito</label>
+  </div>
+
+  <button onclick="informarDados()">Informar dados</button>
+
+  <div id="mensagem" class="erro"></div>
+
+  <!-- PIX -->
+  <div id="pixPanel" class="painel">
+    <h3>Pagamento via Pix</h3><br>
+    <p>CPF: 86136810930</p>
+    <p id="totalPix"></p>
+    <button onclick="pagar()">Pagar</button>
+  </div>
+
+  <!-- CARTÃO -->
+  <div id="cartaoPanel" class="painel">
+    <h3>Cartão de Crédito</h3>
+
+    <label>Número:</label>
+    <input type="text" id="numeroCartao" onkeyup="verificarCartao()">
+    <img id="bandeira">
+    <div id="erroCartao" class="erro"></div>
+
+    <label>Parcelas:</label>
+    <select id="parcelas" onchange="calcularParcelas()"></select>
+
+    <p id="totalCartao"></p>
+
+    <button onclick="pagar()">Pagar</button>
+  </div>
+
+  <div id="sucesso" class="sucesso"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
